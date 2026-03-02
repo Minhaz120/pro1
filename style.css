@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.mainbox{
+    width: 300px;
+    height: 500px;
+    background-color: rgb(250, 247, 247);
+    border: 2px solid;
+    margin: 30px auto;
+    border-radius: 25px 5px;
+    transition: 0.3s;
+    
+    
+}
+h1{
+    border: 2px solid;
+    margin: 40px auto;
+    
+    border-radius: 20%;
+    width: fit-content;
+}
+img{
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+    width: 100px;
+    height: 100px;
+    border: 2px solid coral;
+    border-top: 10px;
+
+}
+h2{
+    margin:10px auto;
+    width: fit-content;
+    font-size: 18px;
+    padding: 3px;
+    text-align: center;
+    
+}
